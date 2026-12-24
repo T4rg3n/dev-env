@@ -22,6 +22,16 @@ if [ ! -f /etc/yum.repos.d/tailscale.repo ]; then
     sudo dnf config-manager addrepo --from-repofile=https://pkgs.tailscale.com/stable/fedora/tailscale.repo
 fi
 
+# RPM Fusion (free + nonfree) — Steam lives in nonfree. Release RPMs land in
+# /usr/share/dnf5/repos.d/, so check the packages rather than yum.repos.d.
+FEDORA_VER="$(rpm -E %fedora)"
+if ! rpm -q rpmfusion-free-release >/dev/null 2>&1; then
+    sudo dnf install -y "https://mirrors.rpmfusion.org/free/fedora/rpmfusion-free-release-${FEDORA_VER}.noarch.rpm"
+fi
+if ! rpm -q rpmfusion-nonfree-release >/dev/null 2>&1; then
+    sudo dnf install -y "https://mirrors.rpmfusion.org/nonfree/fedora/rpmfusion-nonfree-release-${FEDORA_VER}.noarch.rpm"
+fi
+
 # ── Packages ──────────────────────────────────────────────────────────────────
 
 # akmod-evdi is not in the Fedora repos (dropped before F45). evdi ships
@@ -42,7 +52,8 @@ sudo dnf install -y \
     docker-compose-switch \
     ddcutil \
     i2c-tools \
-    tailscale
+    tailscale \
+    steam
 
 # Upgrade Tailscale if Fedora's older package was already installed before the
 # official repo was added (plain `dnf install` alone may leave the old version).

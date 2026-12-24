@@ -8,7 +8,7 @@ Run `./setup.sh` to restore the full environment from scratch. Each script is id
 
 **System (`system/`)**
 
-- DNF packages and repos (GitHub CLI, VS Code, Tailscale official repo [Fedora’s package lags], btop, fingerprint auth, powertop, tuned). `tlp` is not installed: it conflicts with `tuned`. `akmod-evdi` is not in the Fedora repos; evdi comes from the DisplayLink RPM via DKMS.
+- DNF packages and repos (GitHub CLI, VS Code, Tailscale official repo [Fedora’s package lags], RPM Fusion free + nonfree, Steam, btop, fingerprint auth, powertop, tuned). `tlp` is not installed: it conflicts with `tuned`. `akmod-evdi` is not in the Fedora repos; evdi comes from the DisplayLink RPM via DKMS.
 - Deep sleep (`mem_sleep_default=deep`)
 - `tuned` balanced-battery profile
 - NVMe/WiFi runtime autosuspend udev rules

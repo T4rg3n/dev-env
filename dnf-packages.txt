@@ -312,6 +312,8 @@ realmd
 realtek-firmware
 rootfiles
 rpm
+rpmfusion-free-release
+rpmfusion-nonfree-release
 rsync
 rsyslog
 rygel
@@ -336,6 +338,8 @@ spice-webdavd
 sssd-common
 sssd-kcm
 sssd-proxy
+steam
+steam-devices
 sudo
 sushi
 symlinks
