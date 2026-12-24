@@ -1,5 +1,6 @@
 com.bitwarden.desktop flathub
 com.discordapp.Discord flathub
+com.github.finefindus.eyedropper flathub
 it.mijorus.gearlever flathub
 org.kicad.kicad fedora
 org.prismlauncher.PrismLauncher flathub

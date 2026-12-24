@@ -24,7 +24,7 @@ Run `./setup.sh` to restore the full environment from scratch. Each script is id
 
 **Apps (`apps/`)**
 
-- Flatpak apps from `flatpak-packages.txt` (Flathub, plus KiCad from the Fedora remote)
+- Flatpak apps from `flatpak-packages.txt` (Flathub, plus KiCad from the Fedora remote), including [Eyedropper](https://apps.gnome.org/Eyedropper/)
 - [Cursor IDE](https://cursor.com) (DNF)
 
 **Utilities (`utils/`)**
@@ -33,6 +33,7 @@ Run `./setup.sh` to restore the full environment from scratch. Each script is id
 - [Gear Lever](https://flathub.org/apps/it.mijorus.gearlever) (AppImage manager)
 - Shell aliases
 - GNOME keyboard shortcuts (Super + E → Files, Super + Shift + S → screenshot snip, Super + D → Show desktop)
+- Super + Ctrl + C picks a screen pixel and opens it in Eyedropper (HEX, RGB, and the other formats)
 - French AZERTY (`fr+azerty`) for the session and the lock screen. A Fedora upgrade resets the system keymap (`localectl`) to `us`, which is what the lock screen uses.
 - [Soft Brightness Plus](https://github.com/jkitching/soft-brightness-plus) from the upstream GitHub release (the extensions.gnome.org build does not support GNOME 51)
 - Fingerprint: GNOME 51 only allows it for unlock / after sleep. Boot login is password-only on purpose (keyring cannot be unlocked by fingerprint alone).

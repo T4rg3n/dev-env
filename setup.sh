@@ -48,6 +48,9 @@ bash "$DIR/utils/aliases.sh"
 step "Configuring GNOME keyboard shortcuts"
 bash "$DIR/utils/keybindings.sh"
 
+step "Binding Super + Ctrl + C to Eyedropper"
+bash "$DIR/utils/eyedropper.sh"
+
 step "French AZERTY for the session and the lock screen"
 bash "$DIR/system/keyboard-azerty.sh"
 
